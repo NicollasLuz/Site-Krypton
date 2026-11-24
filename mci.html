@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCI — Nossos Robôs — Krypton FRC #9487</title>
+  <meta name="description" content="Os robôs da Krypton FRC #9487: vídeo de apresentação, desmembramento, desafios e CAD.">
+  <link rel="icon" type="image/png" href="assets/img/brasao-krypton-9487.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="theme-color" content="#05080a">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Filtro que pinta a logo branca com o verde da equipe (usado na barra da marca) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="pintaVerde" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.184  0 0 0 0 0.847  0 0 0 0 0.659  0 0 0 1 0"/></filter>
+  </svg>
+
+  <!-- ============ CABEÇALHO (igual em todas as páginas) ============ -->
+  <header class="cabecalho">
+    <nav class="barra-menu" id="menu" aria-label="Páginas do site">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="equipe.html">Apresentação da equipe</a></li>
+          <li><a href="projetos-sociais.html">Projetos sociais</a></li>
+          <li><a href="mci.html" title="MCI: Machine, CAD e Integração — nossos robôs" aria-current="page">MCI</a></li>
+          <li><a href="ajuda.html" title="Materiais, capacitações e como apoiar a equipe">Ajuda</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="barra-marca">
+      <div class="container barra-marca__inner">
+        <a class="marca" href="index.html" aria-label="Krypton FRC #9487 — página inicial">
+          <img src="assets/img/brasao-krypton-9487.png" alt="" width="392" height="624">
+          <span class="marca__texto">Krypton <small>FRC #9487</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle__texto">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="faixa faixa--branca" aria-labelledby="t-robos">
+      <div class="container container--estreito">
+        <h1 id="t-robos" class="titulo-centro">Nossos Robôs</h1>
+        <!-- Vídeo: só carrega o YouTube ao clicar. TROCAR: ID do vídeo em data-youtube -->
+        <div class="video" data-youtube="" data-busca="KRYPTON FRC #9487 ROBOT REVEAL 26">
+          <button class="video__play" type="button" aria-label="Assistir: Krypton FRC #9487 — Robot Reveal 26">
+            <span class="video__titulo">KRYPTON FRC #9487 - ROBOT REVEAL 26</span>
+            <span class="video__icone" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="faixa faixa--cinza" aria-label="Robôs por temporada">
+      <div class="container container--estreito">
+        <ul class="grade-exp grade-exp--escura">
+          <li class="card-exp" id="card-robo26">
+            <h2 class="card-exp__titulo">NOME DO ROBÔ 2026</h2>
+            <div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div>
+            <p class="card-exp__sub">Temporada 2026 · REBUILT</p>
+            <p class="card-exp__resumo">TROCAR: resumo do robô — o que ele faz em campo e seu principal destaque.</p>
+            <button class="card-exp__abrir" type="button" aria-expanded="false" aria-controls="det-robo26">
+              <span>Ver mais</span><i class="chevron" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li class="detalhe" id="det-robo26" hidden aria-labelledby="det-robo26-t">
+            <div class="detalhe__topo">
+              <h3 id="det-robo26-t">NOME DO ROBÔ 2026</h3>
+              <button class="detalhe__fechar" type="button" data-fechar="det-robo26">Fechar <span aria-hidden="true">✕</span></button>
+            </div>
+            <div class="desmembramento">
+              <h4>Desmembramento do robô</h4>
+              <div class="abas" role="tablist" aria-label="Partes do NOME DO ROBÔ 2026">
+                <button role="tab" id="robo26-aba0" aria-controls="robo26-painel0" aria-selected="true">Chassi</button>
+                <button role="tab" id="robo26-aba1" aria-controls="robo26-painel1" aria-selected="false" tabindex="-1">Tração</button>
+                <button role="tab" id="robo26-aba2" aria-controls="robo26-painel2" aria-selected="false" tabindex="-1">Coletor</button>
+                <button role="tab" id="robo26-aba3" aria-controls="robo26-painel3" aria-selected="false" tabindex="-1">Lançador</button>
+                <button role="tab" id="robo26-aba4" aria-controls="robo26-painel4" aria-selected="false" tabindex="-1">Eletrônica</button>
+              </div>
+              <div class="aba-painel" role="tabpanel" id="robo26-painel0" aria-labelledby="robo26-aba0"><p>Estrutura em alumínio cortado e dobrado, leve e rígida.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo26-painel1" aria-labelledby="robo26-aba1" hidden><p>Tração swerve: cada roda gira de forma independente.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo26-painel2" aria-labelledby="robo26-aba2" hidden><p>Rolos de borracha recolhem as peças do chão.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo26-painel3" aria-labelledby="robo26-aba3" hidden><p>Rodas duplas com ângulo ajustável e mira automática.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo26-painel4" aria-labelledby="robo26-aba4" hidden><p>roboRIO, motores brushless, sensores e câmera.</p></div>
+            </div>
+            <h4>Desafios para construção do robô</h4>
+            <!-- TROCAR -->
+            <p>Os maiores desafios da temporada: reduzir o peso sem perder rigidez, evitar que as peças travem no coletor e manter a precisão do lançador com a bateria em diferentes cargas.</p>
+            <div class="detalhe__fotos"><div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div><div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div></div>
+            <div class="cad">
+              <!-- TROCAR: link do CAD -->
+              <a class="btn btn--escuro" href="#" data-sem-link="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16 6 10l1.4-1.4 3.6 3.6V3h2v9.2l3.6-3.6L18 10Zm-7 4v-4h2v2h10v-2h2v4Z"/></svg> Baixar nosso CAD</a>
+              <p class="cad__ajuda">CAD é o projeto 3D completo do robô (abre no Onshape ou em outro programa de modelagem).</p>
+            </div>
+            <button class="detalhe__recolher" type="button" data-fechar="det-robo26"><span>Recolher</span><i class="chevron chevron--cima" aria-hidden="true"></i></button>
+          </li>
+          <li class="card-exp" id="card-robo25">
+            <h2 class="card-exp__titulo">NOME DO ROBÔ 2025</h2>
+            <div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div>
+            <p class="card-exp__sub">Temporada 2025 · REEFSCAPE</p>
+            <p class="card-exp__resumo">TROCAR: resumo do robô — o que ele faz em campo e seu principal destaque.</p>
+            <button class="card-exp__abrir" type="button" aria-expanded="false" aria-controls="det-robo25">
+              <span>Ver mais</span><i class="chevron" aria-hidden="true"></i>
+            </button>
+          </li>
+          <li class="detalhe" id="det-robo25" hidden aria-labelledby="det-robo25-t">
+            <div class="detalhe__topo">
+              <h3 id="det-robo25-t">NOME DO ROBÔ 2025</h3>
+              <button class="detalhe__fechar" type="button" data-fechar="det-robo25">Fechar <span aria-hidden="true">✕</span></button>
+            </div>
+            <div class="desmembramento">
+              <h4>Desmembramento do robô</h4>
+              <div class="abas" role="tablist" aria-label="Partes do NOME DO ROBÔ 2025">
+                <button role="tab" id="robo25-aba0" aria-controls="robo25-painel0" aria-selected="true">Chassi</button>
+                <button role="tab" id="robo25-aba1" aria-controls="robo25-painel1" aria-selected="false" tabindex="-1">Tração</button>
+                <button role="tab" id="robo25-aba2" aria-controls="robo25-painel2" aria-selected="false" tabindex="-1">Coletor</button>
+                <button role="tab" id="robo25-aba3" aria-controls="robo25-painel3" aria-selected="false" tabindex="-1">Lançador</button>
+                <button role="tab" id="robo25-aba4" aria-controls="robo25-painel4" aria-selected="false" tabindex="-1">Eletrônica</button>
+              </div>
+              <div class="aba-painel" role="tabpanel" id="robo25-painel0" aria-labelledby="robo25-aba0"><p>Estrutura em alumínio cortado e dobrado, leve e rígida.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo25-painel1" aria-labelledby="robo25-aba1" hidden><p>Tração swerve: cada roda gira de forma independente.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo25-painel2" aria-labelledby="robo25-aba2" hidden><p>Rolos de borracha recolhem as peças do chão.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo25-painel3" aria-labelledby="robo25-aba3" hidden><p>Rodas duplas com ângulo ajustável e mira automática.</p></div>
+              <div class="aba-painel" role="tabpanel" id="robo25-painel4" aria-labelledby="robo25-aba4" hidden><p>roboRIO, motores brushless, sensores e câmera.</p></div>
+            </div>
+            <h4>Desafios para construção do robô</h4>
+            <!-- TROCAR -->
+            <p>Os maiores desafios da temporada: reduzir o peso sem perder rigidez, evitar que as peças travem no coletor e manter a precisão do lançador com a bateria em diferentes cargas.</p>
+            <div class="detalhe__fotos"><div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div><div class="foto " role="img" aria-label="Foto do robô (foto a substituir)"></div></div>
+            <div class="cad">
+              <!-- TROCAR: link do CAD -->
+              <a class="btn btn--escuro" href="#" data-sem-link="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16 6 10l1.4-1.4 3.6 3.6V3h2v9.2l3.6-3.6L18 10Zm-7 4v-4h2v2h10v-2h2v4Z"/></svg> Baixar nosso CAD</a>
+              <p class="cad__ajuda">CAD é o projeto 3D completo do robô (abre no Onshape ou em outro programa de modelagem).</p>
+            </div>
+            <button class="detalhe__recolher" type="button" data-fechar="det-robo25"><span>Recolher</span><i class="chevron chevron--cima" aria-hidden="true"></i></button>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CONTATE-NOS (fim de todas as páginas) ============ -->
+  <footer class="contato" id="contato" aria-labelledby="t-contato">
+    <div class="container">
+      <h2 id="t-contato" class="titulo-centro">Contate-nos</h2>
+      <p class="contato__sub">para apoiar nosso trabalho ou tirar dúvidas</p>
+
+      <div class="contato__grade">
+        <form class="form" id="formContato" novalidate>
+          <div class="form__linha">
+            <div class="campo">
+              <label for="nome">Nome <span class="obrig">(obrigatório)</span></label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+              <p class="campo__erro" id="erro-nome" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="email">Email <span class="obrig">(obrigatório)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="erro-email">
+              <p class="campo__erro" id="erro-email" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto">
+                <option value="">Escolha…</option>
+                <option value="patrocinio">Quero patrocinar / apoiar</option>
+                <option value="capacitacao">Capacitação para escola</option>
+                <option value="pecas">Doação de peças</option>
+                <option value="outro">Outro assunto</option>
+              </select>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" maxlength="1000"></textarea>
+          </div>
+          <div class="form__acoes">
+            <button class="btn btn--verde" type="submit">Enviar</button>
+          </div>
+          <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="contato__lado">
+          <a class="contato__email" href="mailto:krypon@kryptonfrc.com">krypon@kryptonfrc.com</a>
+          <!-- TROCAR: links das redes sociais -->
+          <ul class="redes">
+            <li><a href="#" data-sem-link="true" aria-label="Instagram da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5Zm0 8a3 3 0 1 1 3-3 3 3 0 0 1-3 3Zm5.2-9.4a1.2 1.2 0 1 0 1.2 1.2 1.2 1.2 0 0 0-1.2-1.2ZM12 2c-2.7 0-3 0-4.1.1A6 6 0 0 0 2.1 7.9C2 9 2 9.3 2 12s0 3 .1 4.1a6 6 0 0 0 5.8 5.8c1.1.1 1.4.1 4.1.1s3 0 4.1-.1a6 6 0 0 0 5.8-5.8c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1a6 6 0 0 0-5.8-5.8C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1a4.1 4.1 0 0 1 4.1 4.1c.1 1 .1 1.3.1 4s0 3-.1 4a4.1 4.1 0 0 1-4.1 4.1c-1 .1-1.3.1-4 .1s-3 0-4-.1A4.1 4.1 0 0 1 3.9 16c-.1-1-.1-1.3-.1-4s0-3 .1-4A4.1 4.1 0 0 1 8 3.9c1-.1 1.3-.1 4-.1Z"/></svg></a></li>
+            <li><a href="#" data-sem-link="true" aria-label="X (Twitter) da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.3 5.7Zm-1 16.2h1.7L7.3 4.7H5.5Z"/></svg></a></li>
+            <li><a href="#" data-sem-link="true" aria-label="YouTube da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.8 3Z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="rodape-copy">© 2026 Krypton FRC #9487 · Equipe de robótica</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

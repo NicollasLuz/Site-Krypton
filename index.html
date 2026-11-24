@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krypton FRC #9487 — Equipe de Robótica</title>
+  <meta name="description" content="Krypton FRC #9487: equipe de robótica estudantil da FIRST Robotics Competition.">
+  <link rel="icon" type="image/png" href="assets/img/brasao-krypton-9487.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="theme-color" content="#05080a">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Exo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Filtro que pinta a logo branca com o verde da equipe (usado na barra da marca) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="pintaVerde" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.184  0 0 0 0 0.847  0 0 0 0 0.659  0 0 0 1 0"/></filter>
+  </svg>
+
+  <!-- ============ CABEÇALHO (igual em todas as páginas) ============ -->
+  <header class="cabecalho">
+    <nav class="barra-menu" id="menu" aria-label="Páginas do site">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="equipe.html">Apresentação da equipe</a></li>
+          <li><a href="projetos-sociais.html">Projetos sociais</a></li>
+          <li><a href="mci.html" title="MCI: Machine, CAD e Integração — nossos robôs">MCI</a></li>
+          <li><a href="ajuda.html" title="Materiais, capacitações e como apoiar a equipe">Ajuda</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="barra-marca">
+      <div class="container barra-marca__inner">
+        <a class="marca" href="index.html" aria-label="Krypton FRC #9487 — página inicial">
+          <img src="assets/img/brasao-krypton-9487.png" alt="" width="392" height="624">
+          <span class="marca__texto">Krypton <small>FRC #9487</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="menu-toggle__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle__texto">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO: a .hero-track dá espaço de rolagem; o .hero fica grudado enquanto a nave decola -->
+    <section class="hero-track" id="topo" aria-label="Apresentação">
+      <div class="hero">
+        <div class="hero__ceu" aria-hidden="true"></div>
+        <div class="estrelas" aria-hidden="true">
+          <div class="estrelas__camada" data-depth="0.15"></div>
+          <div class="estrelas__camada" data-depth="0.35"></div>
+          <div class="estrelas__camada" data-depth="0.6"></div>
+        </div>
+        <div class="halo" id="halo" aria-hidden="true"></div>
+
+        <div class="nave-palco" aria-hidden="true">
+          <div class="nave" id="nave">
+            <div class="nave__flutua">
+              <svg class="nave__svg" viewBox="320 225 440 700">
+                <defs>
+                  <linearGradient id="gChama" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#ffffff"/>
+                    <stop offset="0.35" stop-color="#5ff2c4"/>
+                    <stop offset="1" stop-color="#049c7c" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <g class="nave__chama">
+                  <ellipse cx="540" cy="860" rx="34" ry="70" fill="url(#gChama)"/>
+                  <ellipse cx="540" cy="845" rx="12" ry="38" fill="#fff" opacity="0.9"/>
+                </g>
+                <image href="assets/img/logo-nave-branca.png" width="1080" height="1080"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__texto" id="heroTexto">
+          <p class="sobretitulo">Equipe de robótica · FIRST Robotics Competition</p>
+          <h1>Krypton <span>FRC #9487</span></h1>
+          <p class="hero__sub">Do nosso planeta de origem até a próxima competição: construímos robôs, formamos pessoas e levamos tecnologia para a comunidade.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--verde" href="equipe.html">Conheça a equipe</a>
+            <a class="btn btn--contorno" href="#contato" data-assunto="patrocinio">Apoie a missão</a>
+          </div>
+        </div>
+
+        <a class="role" href="#quem-somos" aria-label="Rolar para a próxima seção"><span>Role para decolar</span><i></i></a>
+      </div>
+    </section>
+
+    <!-- QUEM SOMOS -->
+    <section class="faixa faixa--clara" id="quem-somos" aria-labelledby="t-quem">
+      <div class="container container--texto">
+        <h2 id="t-quem">Quem somos</h2>
+        <!-- TROCAR: missão e história reais -->
+        <p class="texto-longo">A Krypton FRC #9487 é uma equipe de robótica formada por estudantes do ensino médio que compete na <abbr title="FIRST Robotics Competition — competição internacional de robótica para estudantes do ensino médio">FRC</abbr>. A cada temporada projetamos, construímos e programamos um robô do zero, aprendendo engenharia na prática.</p>
+        <p class="texto-longo">Nossa missão é inspirar jovens a seguir carreiras em ciência e tecnologia e levar esse conhecimento para escolas e comunidades. Nascemos da vontade de um grupo de estudantes de trazer a robótica competitiva para a nossa cidade — e seguimos crescendo em membros, robôs e impacto.</p>
+      </div>
+    </section>
+
+    <!-- EQUIPE (resumo) -->
+    <section class="faixa faixa--cinza" aria-labelledby="t-equipe">
+      <div class="container">
+        <h2 id="t-equipe" class="titulo-centro">Equipe</h2>
+        <!-- TROCAR: valores em data-alvo -->
+        <ul class="destaques">
+          <li><strong class="contador" data-alvo="12">12</strong><span>Membros</span></li>
+          <li><strong class="contador" data-alvo="3">3</strong><span>Anos</span></li>
+          <li><strong class="contador" data-alvo="2">2</strong><span>Mentores</span></li>
+          <li><strong class="contador" data-alvo="10">10</strong><span>Patrocinadores</span></li>
+        </ul>
+        <p class="centro"><a class="ver-mais" href="equipe.html">Ver mais sobre a equipe <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA (resumo) -->
+    <section class="faixa faixa--escura" aria-labelledby="t-traj">
+      <div class="container">
+        <h2 id="t-traj" class="titulo-centro">Trajetória</h2>
+        <div class="trajetoria-resumo">
+          <p class="trajetoria-resumo__titulo">Começo da trajetória</p>
+          <!-- TROCAR -->
+          <p>Em 2023 um grupo de estudantes fundou a equipe e conquistou o número FRC #9487. Em 2024 veio o primeiro robô e a estreia em competição oficial.</p>
+          <p><a class="ver-mais" href="equipe.html#trajetoria">Ver a trajetória completa <span aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATROCINADORES (resumo) -->
+    <section class="faixa faixa--marrom" aria-labelledby="t-patro">
+      <div class="container">
+        <h2 id="t-patro" class="titulo-centro">Patrocinadores</h2>
+        <h3 class="titulo-centro titulo-centro--menor">Patrocinadores masters</h3>
+        <!-- TROCAR: troque cada <li> por <li><img src="logo.png" alt="Nome da empresa"></li> -->
+        <ul class="logos logos--master">
+          <li>Patrocinador Master 1</li>
+          <li>Patrocinador Master 2</li>
+          <li>Patrocinador Master 3</li>
+        </ul>
+        <p class="centro"><a class="ver-mais" href="equipe.html#patrocinadores">Ver todos os patrocinadores <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CONTATE-NOS (fim de todas as páginas) ============ -->
+  <footer class="contato" id="contato" aria-labelledby="t-contato">
+    <div class="container">
+      <h2 id="t-contato" class="titulo-centro">Contate-nos</h2>
+      <p class="contato__sub">para apoiar nosso trabalho ou tirar dúvidas</p>
+
+      <div class="contato__grade">
+        <form class="form" id="formContato" novalidate>
+          <div class="form__linha">
+            <div class="campo">
+              <label for="nome">Nome <span class="obrig">(obrigatório)</span></label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+              <p class="campo__erro" id="erro-nome" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="email">Email <span class="obrig">(obrigatório)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="erro-email">
+              <p class="campo__erro" id="erro-email" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto">
+                <option value="">Escolha…</option>
+                <option value="patrocinio">Quero patrocinar / apoiar</option>
+                <option value="capacitacao">Capacitação para escola</option>
+                <option value="pecas">Doação de peças</option>
+                <option value="outro">Outro assunto</option>
+              </select>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" maxlength="1000"></textarea>
+          </div>
+          <div class="form__acoes">
+            <button class="btn btn--verde" type="submit">Enviar</button>
+          </div>
+          <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="contato__lado">
+          <a class="contato__email" href="mailto:krypon@kryptonfrc.com">krypon@kryptonfrc.com</a>
+          <!-- TROCAR: links das redes sociais -->
+          <ul class="redes">
+            <li><a href="#" data-sem-link="true" aria-label="Instagram da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5Zm0 8a3 3 0 1 1 3-3 3 3 0 0 1-3 3Zm5.2-9.4a1.2 1.2 0 1 0 1.2 1.2 1.2 1.2 0 0 0-1.2-1.2ZM12 2c-2.7 0-3 0-4.1.1A6 6 0 0 0 2.1 7.9C2 9 2 9.3 2 12s0 3 .1 4.1a6 6 0 0 0 5.8 5.8c1.1.1 1.4.1 4.1.1s3 0 4.1-.1a6 6 0 0 0 5.8-5.8c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1a6 6 0 0 0-5.8-5.8C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1a4.1 4.1 0 0 1 4.1 4.1c.1 1 .1 1.3.1 4s0 3-.1 4a4.1 4.1 0 0 1-4.1 4.1c-1 .1-1.3.1-4 .1s-3 0-4-.1A4.1 4.1 0 0 1 3.9 16c-.1-1-.1-1.3-.1-4s0-3 .1-4A4.1 4.1 0 0 1 8 3.9c1-.1 1.3-.1 4-.1Z"/></svg></a></li>
+            <li><a href="#" data-sem-link="true" aria-label="X (Twitter) da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.3 5.7Zm-1 16.2h1.7L7.3 4.7H5.5Z"/></svg></a></li>
+            <li><a href="#" data-sem-link="true" aria-label="YouTube da Krypton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.8 3Z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="rodape-copy">© 2026 Krypton FRC #9487 · Equipe de robótica</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
