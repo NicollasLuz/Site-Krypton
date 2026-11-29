@@ -249,12 +249,10 @@ h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; 
 [data-expandido="false"] .extra { display: none; }
 .extra.surgindo { animation: surgir .4s ease both; }
 
-/* Temporadas: mostram o ano em que a pessoa participou */
-.temporadas { display: inline-flex; gap: .45rem; justify-content: center; margin-top: .7rem; }
-.temporadas li, .temporadas span { display: grid; place-items: center; width: 36px; height: 28px; border-radius: 6px; font-family: var(--fonte-titulo); font-size: .72rem; font-weight: 700; }
-.temporadas .sim { background: var(--verde-botao); color: var(--branco); }
-.temporadas .nao { background: rgba(13,31,26,.07); color: #5f6f69; text-decoration: line-through; }
-.temporadas--exemplo { vertical-align: middle; margin: 0 .2rem; }
+/* Temporadas: logos das temporadas em que a pessoa participou */
+.temporadas { display: flex; flex-wrap: wrap; gap: .5rem .7rem; justify-content: center; align-items: center; margin-top: .9rem; }
+.temporadas li { display: grid; place-items: center; }
+.temporadas img { height: 46px; width: auto; max-width: 78px; object-fit: contain; }
 
 /* ---------- EQUIPE: Krypton em números ---------- */
 .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
