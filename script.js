@@ -245,10 +245,18 @@
         window.open('https://www.youtube.com/results?search_query=' + busca, '_blank', 'noopener');
         return;
       }
+      // O YouTube exige saber qual site está exibindo o vídeo (erro 153 sem isso).
+      // Aberto direto do computador (file://) não existe site, então o vídeo abre no YouTube.
+      if (!/^https?:$/.test(window.location.protocol)) {
+        window.open('https://www.youtube.com/watch?v=' + encodeURIComponent(id), '_blank', 'noopener');
+        return;
+      }
       const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
+      const origem = encodeURIComponent(window.location.origin);
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&origin=${origem}`;
       iframe.title = botao.getAttribute('aria-label');
-      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       iframe.allowFullscreen = true;
       caixa.replaceChildren(iframe);
     });
@@ -257,7 +265,7 @@
   /* ---------- 8) FORMULÁRIO DE CONTATO ---------- */
   // Para envio direto sem servidor, crie um formulário no Formspree e coloque a URL abaixo.
   const ENDPOINT_FORMULARIO = ''; // TROCAR: ex. 'https://formspree.io/f/abcdwxyz'
-  const EMAIL_EQUIPE = 'krypon@kryptonfrc.com';
+  const EMAIL_EQUIPE = 'krypton.frc@gmail.com';
 
   const form = document.getElementById('formContato');
   if (!form) return;
