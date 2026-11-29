@@ -66,10 +66,10 @@
   const pista = document.querySelector('.hero-track');
   const camadas = document.querySelectorAll('.estrelas__camada');
   if (pista && camadas.length) {
-    const quantidades = [240, 100, 40];
+    const quantidades = [260, 110, 45];
     const gerarEstrelas = () => {
       const largura = window.innerWidth;
-      const altura = window.innerHeight * 1.7; // folga para o parallax
+      const altura = window.innerHeight * 1.6; // folga para o parallax
       camadas.forEach((camada, i) => {
         const sombras = [];
         for (let n = 0; n < quantidades[i]; n++) {
@@ -110,7 +110,7 @@
     };
     // Só anima enquanto há movimento (economiza bateria com a página parada)
     const loop = () => {
-      atual = lerp(atual, alvo, 0.1);
+      atual = lerp(atual, alvo, 0.08);
       if (Math.abs(atual - alvo) < 0.0005) atual = alvo;
       desenhar(atual);
       if (atual !== alvo) requestAnimationFrame(loop); else animando = false;

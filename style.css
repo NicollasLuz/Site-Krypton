@@ -73,10 +73,6 @@ h4 { font-size: 1rem; }
 h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; width: 56px; height: 3px; margin: .8rem auto 0; border-radius: 3px; background: var(--verde-claro); box-shadow: 0 0 12px var(--verde); }
 .titulo-centro--menor { font-size: clamp(1rem, .9rem + .6vw, 1.25rem); margin-top: 2.5rem; color: var(--verde-claro); letter-spacing: .08em; text-transform: uppercase; }
 .legenda-centro { text-align: center; color: var(--texto-suave); margin: -.6rem auto 2rem; max-width: 62ch; font-size: .95rem; }
-.sobretitulo {
-  font-family: var(--fonte-titulo); font-size: .78rem; font-weight: 700;
-  letter-spacing: .22em; text-transform: uppercase; color: var(--verde-claro); margin-bottom: .6rem;
-}
 
 /* ---------- Botões (mesmo formato em todo o site) ---------- */
 .btn {
@@ -148,7 +144,7 @@ h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; 
 .faixa--clara h2 { margin-bottom: .4rem; }
 
 /* ---------- HERO com a decolagem da nave ---------- */
-.hero-track { position: relative; height: 210vh; }
+.hero-track { position: relative; height: 220vh; }
 .hero {
   position: sticky; top: var(--cab-altura);
   height: calc(100vh - var(--cab-altura)); height: calc(100dvh - var(--cab-altura));
@@ -159,30 +155,31 @@ h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; 
   background:
     radial-gradient(55% 45% at 18% 22%, rgba(4,156,124,.30), transparent 70%),
     radial-gradient(45% 40% at 85% 75%, rgba(47,216,168,.16), transparent 70%),
-    radial-gradient(70% 60% at 50% 50%, #0b1a1a, var(--preto) 75%);
+    linear-gradient(180deg, rgba(5,8,10,.82), rgba(5,8,10,.9)),
+    /* TROCAR: foto de fundo do hero (placeholder do Unsplash, igual ao exemplo) */
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1920&q=70") center / cover no-repeat,
+    var(--preto);
 }
 .estrelas { position: absolute; inset: 0; z-index: -3; pointer-events: none; }
-.estrelas__camada { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; will-change: transform; }
-.estrelas__camada:nth-child(2) { width: 2px; height: 2px; }
-.estrelas__camada:nth-child(3) { width: 3px; height: 3px; }
+.estrelas__camada { position: absolute; top: 0; left: 0; width: 2px; height: 2px; border-radius: 50%; will-change: transform; }
+.estrelas__camada:nth-child(2) { width: 3px; height: 3px; }
+.estrelas__camada:nth-child(3) { width: 4px; height: 4px; }
 .halo {
-  position: absolute; z-index: -2; top: 38%; left: 50%;
-  width: min(60vmin, 520px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
-  background: radial-gradient(circle, rgba(47,216,168,.45), rgba(4,156,124,.18) 45%, transparent 70%);
-  filter: blur(20px); animation: pulsar 5s ease-in-out infinite; will-change: transform, opacity;
+  position: absolute; z-index: -2; top: 42%; left: 50%;
+  width: min(70vmin, 560px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
+  background: radial-gradient(circle, rgba(47,216,168,.55), rgba(4,156,124,.25) 45%, transparent 70%);
+  filter: blur(18px); animation: pulsar 5s ease-in-out infinite; will-change: transform, opacity;
 }
-/* A nave fica acima do texto; o tamanho acompanha a altura da tela para nunca cobrir o título */
-.nave-palco { position: absolute; top: 4vh; left: 50%; z-index: 1; width: clamp(90px, min(20vmin, 18vh), 210px); transform: translateX(-50%); perspective: 900px; }
+/* Nave grande no centro, com o halo atrás; o tamanho acompanha a altura da tela para não cobrir o título */
+.nave-palco { position: absolute; top: 50%; left: 50%; z-index: 1; width: clamp(120px, min(26vmin, 30vh), 250px); transform: translate(-50%, -66%); perspective: 900px; }
 .nave { transform-style: preserve-3d; will-change: transform, opacity; }
 .nave__flutua { animation: flutuar 4s ease-in-out infinite; }
-.nave__svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 0 18px rgba(47,216,168,.55)); }
+.nave__svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 0 22px rgba(47,216,168,.55)); }
 .nave__chama { transform-origin: 540px 800px; animation: tremer .14s ease-in-out infinite alternate; }
 
-.hero__texto { position: absolute; z-index: 2; left: 0; right: 0; bottom: 7vh; padding: 0 1rem; text-align: center; will-change: transform, opacity; }
+.hero__texto { position: absolute; z-index: 2; left: 0; right: 0; bottom: 9vh; padding: 0 1rem; text-align: center; will-change: transform, opacity; }
 .hero h1 { font-weight: 900; font-size: clamp(2.1rem, 1rem + 5vw, 4.6rem); line-height: 1.05; letter-spacing: .05em; text-transform: uppercase; text-shadow: 0 0 30px rgba(4,156,124,.6); }
 .hero h1 span { display: block; font-size: .45em; letter-spacing: .3em; color: var(--verde-claro); margin-top: .4rem; }
-.hero__sub { max-width: 46ch; margin: 1rem auto 1.6rem; color: var(--texto-suave); font-size: 1.08em; }
-.hero__acoes { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
 .role {
   position: absolute; z-index: 2; bottom: 1.4vh; left: 50%; translate: -50% 0;
   display: flex; flex-direction: column; align-items: center; gap: .2rem;
@@ -190,8 +187,8 @@ h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; 
 }
 .role i { width: 11px; height: 11px; border-right: 2px solid var(--verde-claro); border-bottom: 2px solid var(--verde-claro); transform: rotate(45deg); animation: descer 1.6s ease-in-out infinite; }
 @media (max-height: 640px) {
-  .nave-palco { width: 70px; top: 1vh; }
-  .hero__sub, .role { display: none; }
+  .nave-palco { width: clamp(80px, 24vh, 140px); }
+  .role { display: none; }
 }
 
 /* ---------- HOME: destaques da equipe ---------- */
@@ -412,7 +409,6 @@ h1.titulo-centro::after, h2.titulo-centro::after { content: ""; display: block; 
   .rota__linha { display: none; }
   .detalhe__topo h3 { padding-left: 0; text-align: left; }
   .capacitacao--dir { margin-left: 0; }
-  .hero__acoes .btn { width: 100%; max-width: 320px; }
 }
 @media (max-width: 460px) {
   .grade-membros { grid-template-columns: 1fr; max-width: 300px; }
