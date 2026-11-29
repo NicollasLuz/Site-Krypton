@@ -15,15 +15,23 @@
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Filtro que pinta a logo branca com o verde da equipe (usado na barra da marca) -->
+  <!-- Filtro que pinta a logo branca com o verde da equipe (usado no cabeçalho) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <filter id="pintaVerde" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.184  0 0 0 0 0.847  0 0 0 0 0.659  0 0 0 1 0"/></filter>
   </svg>
 
   <!-- ============ CABEÇALHO (igual em todas as páginas) ============ -->
   <header class="cabecalho">
-    <nav class="barra-menu" id="menu" aria-label="Páginas do site">
-      <div class="container">
+    <div class="container cabecalho__inner">
+      <a class="marca" href="index.html" aria-label="Krypton FRC #9487 — página inicial">
+        <img src="assets/img/brasao-krypton-9487.png" alt="" width="392" height="624">
+        <span class="marca__texto">Krypton <small>FRC #9487</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-toggle__icone" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-toggle__texto">Menu</span>
+      </button>
+      <nav class="barra-menu" id="menu" aria-label="Páginas do site">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="equipe.html">Apresentação da equipe</a></li>
@@ -31,19 +39,7 @@
           <li><a href="mci.html" title="MCI: Machine, CAD e Integração — nossos robôs">MCI</a></li>
           <li><a href="ajuda.html" title="Materiais, capacitações e como apoiar a equipe" aria-current="page">Ajuda</a></li>
         </ul>
-      </div>
-    </nav>
-    <div class="barra-marca">
-      <div class="container barra-marca__inner">
-        <a class="marca" href="index.html" aria-label="Krypton FRC #9487 — página inicial">
-          <img src="assets/img/brasao-krypton-9487.png" alt="" width="392" height="624">
-          <span class="marca__texto">Krypton <small>FRC #9487</small></span>
-        </a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menu">
-          <span class="menu-toggle__icone" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span class="menu-toggle__texto">Menu</span>
-        </button>
-      </div>
+      </nav>
     </div>
   </header>
 
